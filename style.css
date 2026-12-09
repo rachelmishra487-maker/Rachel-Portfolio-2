@@ -3254,103 +3254,99 @@ body.subpage main.section-light {
   gap: 0.4rem;
 }
 
-/* Verified Original GoUni Figma Artifacts Stage */
-.gouni-verified-stage {
+/* Balanced 3-Phone Side-by-Side Stage (Actual Figma App Screens) */
+.gouni-phones-stage {
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  gap: clamp(1.2rem, 2.5vw, 2.5rem);
+  gap: clamp(1.25rem, 3vw, 2.85rem);
   width: 100%;
-  padding: 1.5rem 0 1rem 0;
+  padding: 2.25rem 0 1.25rem 0;
   position: relative;
   z-index: 1;
 }
 
-.gouni-artifact-card {
-  border-radius: 18px;
-  overflow: hidden;
-  cursor: pointer;
-  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.3s ease;
+.gouni-phone-mockup {
   position: relative;
-  background: #FFFFFF;
+  flex: 0 1 250px;
+  width: clamp(200px, 21vw, 250px);
+  cursor: pointer;
+  transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1), filter 0.35s ease;
+  will-change: transform;
+  filter: drop-shadow(0 24px 44px rgba(35, 10, 44, 0.22)) drop-shadow(0 6px 14px rgba(35, 10, 44, 0.12));
+  outline: none;
 }
 
-.gouni-artifact-primary {
-  flex: 1 1 54%;
-  max-width: 640px;
-  box-shadow: 0 24px 60px rgba(45, 26, 36, 0.12);
-  border: 1.5px solid rgba(233, 79, 145, 0.30);
+.gouni-phone-mockup:focus-visible {
+  filter: drop-shadow(0 0 0 3px #FF6B35) drop-shadow(0 28px 50px rgba(31, 13, 36, 0.35));
 }
 
-.gouni-artifact-primary:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 34px 80px rgba(45, 26, 36, 0.20);
-  border-color: #DF4A7A;
-}
-
-.gouni-artifact-secondary {
-  flex: 1 1 46%;
-  max-width: 540px;
-  box-shadow: 0 24px 55px rgba(45, 26, 36, 0.10);
-  border: 1.5px solid rgba(255, 155, 84, 0.35);
-}
-
-.gouni-artifact-secondary:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 34px 75px rgba(45, 26, 36, 0.18);
-  border-color: #FF6B35;
-}
-
-.artifact-window-bar {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.65rem 1.1rem;
-  background: #2D1A24;
-  border-top-left-radius: 16px;
-  border-top-right-radius: 16px;
-}
-
-.artifact-window-title {
-  margin-left: 0.6rem;
-  font-family: var(--ff-code, monospace);
-  font-size: 0.72rem;
-  color: #F4A3C7;
-  letter-spacing: 0.02em;
-  background: rgba(0, 0, 0, 0.35);
-  padding: 0.25rem 0.75rem;
-  border-radius: 12px;
-  max-width: 75%;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.artifact-img-wrap {
+.gouni-phone-mockup .phone-frame {
   width: 100%;
-  background: #FAF7F4;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  height: auto;
+  background: transparent;
 }
 
-.artifact-img-wrap img {
+.gouni-phone-mockup img {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 248 / 508;
   object-fit: contain;
-  transition: transform 0.4s ease;
+  pointer-events: none;
 }
 
-.gouni-artifact-card:hover .artifact-img-wrap img {
-  transform: scale(1.02);
+.phone-slot-1 {
+  transform: rotate(-2deg);
+  transform-origin: bottom center;
+  z-index: 2;
 }
 
-.gouni-artifact-card:hover .device-hover-badge {
+.phone-slot-2.phone-center-hero {
+  flex: 0 1 282px;
+  width: clamp(224px, 24vw, 282px);
+  transform: translateY(-10px);
+  z-index: 4;
+  filter: drop-shadow(0 30px 56px rgba(35, 10, 44, 0.28)) drop-shadow(0 8px 18px rgba(223, 74, 122, 0.14));
+}
+
+.phone-slot-3 {
+  transform: rotate(2deg);
+  transform-origin: bottom center;
+  z-index: 2;
+}
+
+.gouni-phone-mockup:hover {
+  transform: translateY(-16px) scale(1.03) rotate(0deg);
+  z-index: 15;
+  filter: drop-shadow(0 36px 68px rgba(31, 13, 36, 0.36)) drop-shadow(0 12px 24px rgba(223, 74, 122, 0.22));
+}
+
+.phone-hover-badge {
+  position: absolute;
+  top: -36px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #2D1A24;
+  color: #FFFFFF;
+  padding: 0.35rem 0.85rem;
+  border-radius: 20px;
+  font-family: var(--ff-display);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  border: 1px solid rgba(244, 163, 199, 0.4);
+  box-shadow: 0 4px 14px rgba(45, 26, 36, 0.3);
+  z-index: 20;
+}
+
+.gouni-phone-mockup:hover .phone-hover-badge {
   opacity: 1;
-  visibility: visible;
-  transform: translateY(2px);
+  transform: translateX(-50%) translateY(-4px);
 }
 
 .gouni-hero-footer-bar {
@@ -3466,33 +3462,32 @@ body.subpage main.section-light {
   border-bottom: 1.5px solid #E8DFD5;
 }
 
-/* GoUni Verified Gallery Grid (2 Large Authentic Artifact Cards) */
-.gouni-verified-grid {
-  grid-template-columns: repeat(2, 1fr) !important;
-  gap: 1.8rem;
-}
-
-.gouni-verified-grid .inside-card-preview {
-  height: 250px !important;
-  padding: 0.85rem;
+/* GoUni Complete Mobile App Gallery Preview Cards */
+.inside-gouni-grid .inside-card-preview {
+  height: auto;
+  min-height: 350px;
+  padding: 1.4rem 1.25rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #FAF7F4;
+  background: linear-gradient(180deg, #FFF7FA 0%, #FFF3EC 100%);
 }
 
-.gouni-verified-grid .inside-card-preview img {
-  width: 100% !important;
-  height: 100% !important;
-  max-height: 220px !important;
-  object-fit: contain !important;
-  border-radius: 8px !important;
-  box-shadow: 0 4px 14px rgba(28, 20, 14, 0.08);
-  transition: transform 0.4s ease;
+.inside-gouni-grid .inside-card-preview img {
+  width: clamp(160px, 68%, 212px);
+  height: auto;
+  aspect-ratio: 248 / 508;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 24px rgba(45, 26, 36, 0.16));
+  transition: transform 0.35s ease;
 }
 
-.gouni-verified-grid .inside-screen-card:hover .inside-card-preview img {
-  transform: translateY(-3px) scale(1.02);
+.inside-gouni-grid .inside-screen-card:hover .inside-card-preview img {
+  transform: translateY(-4px) scale(1.03);
+}
+
+.inside-gouni-grid .inside-card-content {
+  padding: 1.05rem 1.2rem 1.25rem;
 }
 
 /* Desktop Previews in Mixed Projects */
@@ -3721,12 +3716,12 @@ body.subpage main.section-light {
 }
 
 .gouni-lightbox-img {
-  max-height: 72vh;
+  max-height: 74vh;
   width: auto;
   max-width: 100%;
   display: block;
-  border-radius: 42px;
-  filter: drop-shadow(0 25px 50px rgba(31, 13, 36, 0.28));
+  object-fit: contain;
+  filter: drop-shadow(0 25px 50px rgba(31, 13, 36, 0.25));
 }
 
 .gouni-lightbox-img.desktop-mode {
@@ -4124,23 +4119,11 @@ body.subpage main.section-light {
   }
   .inside-gouni-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 1.25rem;
+    gap: 1.35rem;
   }
 }
 
 @media (max-width: 900px) {
-  .gouni-verified-stage {
-    flex-direction: column;
-    align-items: center;
-    gap: 1.75rem;
-  }
-  .gouni-artifact-primary,
-  .gouni-artifact-secondary {
-    width: 100%;
-    flex: 1 1 100%;
-    max-width: 100%;
-  }
-
   .hc-stage-composition,
   .pb-stage-composition {
     flex-direction: column;
@@ -4162,23 +4145,17 @@ body.subpage main.section-light {
   }
 
   .gouni-phones-stage {
-    min-height: auto;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    padding: 1.5rem 0.5rem;
-    gap: 1.25rem;
-    -webkit-overflow-scrolling: touch;
-    display: flex;
-    justify-content: flex-start;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.75rem;
+    padding: 1.5rem 0 1rem;
   }
-  .gouni-phone-mockup {
-    position: relative !important;
-    left: auto !important;
-    right: auto !important;
-    bottom: auto !important;
+  .gouni-phone-mockup,
+  .gouni-phone-mockup.phone-center-hero {
+    flex: 0 0 clamp(210px, 38vw, 250px);
+    width: clamp(210px, 38vw, 250px);
     transform: none !important;
-    flex: 0 0 clamp(230px, 65vw, 280px);
-    scroll-snap-align: center;
   }
   .gouni-phone-mockup:hover {
     transform: translateY(-10px) !important;
@@ -4188,8 +4165,11 @@ body.subpage main.section-light {
     max-height: 85vh;
   }
   .gouni-lightbox-media {
-    max-height: 45vh;
-    padding: 1.5rem;
+    max-height: 46vh;
+    padding: 1.25rem;
+  }
+  .gouni-lightbox-img {
+    max-height: 40vh;
   }
   .gouni-lightbox-info {
     padding: 1.5rem;
@@ -4206,8 +4186,18 @@ body.subpage main.section-light {
     width: 100%;
     justify-content: center;
   }
-  .gouni-verified-grid {
-    grid-template-columns: 1fr !important;
+  .gouni-phones-stage {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 1rem 0;
+  }
+  .gouni-phone-mockup,
+  .gouni-phone-mockup.phone-center-hero {
+    flex: 0 0 auto;
+    width: min(260px, 76vw);
+    max-width: 100%;
+    transform: none !important;
   }
   .inside-screens-grid {
     grid-template-columns: 1fr;
@@ -4215,7 +4205,7 @@ body.subpage main.section-light {
   }
   .inside-gouni-grid {
     grid-template-columns: 1fr;
-    gap: 1.25rem;
+    gap: 1.35rem;
   }
   .inside-card-preview {
     height: 200px;
@@ -4227,6 +4217,11 @@ body.subpage main.section-light {
     height: 200px;
   }
   .inside-gouni-grid .inside-card-preview {
-    height: 230px;
+    height: auto;
+    min-height: 320px;
+    padding: 1.2rem 1rem;
+  }
+  .inside-gouni-grid .inside-card-preview img {
+    width: min(200px, 62vw);
   }
 }

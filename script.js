@@ -218,28 +218,127 @@ const showToast = (message) => {
 
 // 7. COMPREHENSIVE PROJECT SCREEN & SYSTEMS DATABASE FOR ALL CASE STUDIES
 const projectScreenRegistry = {
-  // ===================== GOUNI (VERIFIED ORIGINAL FIGMA WORK) =====================
-  'gouni-components': {
+  // ===================== GOUNI (ALL 11 ACTUAL FIGMA APP SCREENS) =====================
+  'gouni-01-welcome': {
     project: 'gouni',
-    src: 'project_gouni_components.png',
-    badge: 'GOUNI · FIGMA COMPONENT SYSTEM (NODE 33-2)',
-    title: 'Figma Token & UI Component Architecture',
-    desc: 'Original component system architected in Figma for the GoUni study-abroad portal: auto-layout program specification cards with multi-state variants, fee transparency badges ($55,000/yr), institutional profiles, and responsive navigation tokens.',
-    patterns: 'Auto-layout cards, interactive button states, tuition cost chips, institutional specs accordion',
-    tokens: 'Brand Orange (#FF633E), Deep Plum (#30232D), Neutral Elevated (#FFFFFF), Surface Light (#FAF9F6)',
-    viewport: 'Figma Auto-Layout Component Canvas (Node 33-2)',
-    isDesktop: true
+    src: 'gouni_screen_01_welcome.png',
+    badge: 'GOUNI · SCREEN 01 · BRAND ENTRY',
+    title: 'Welcome & Start Your Journey Today',
+    desc: 'GoUni mobile entry screen uniting the graduation-globe brand identity with a signature orange geometric hero surface and clear Sign Up / Login CTAs.',
+    patterns: 'Full-bleed brand arc, primary white pill CTA, outline secondary CTA',
+    tokens: 'Brand Orange (#FF6B35), Pure White (#FFFFFF), Obsidian Black (#111111)',
+    viewport: 'iPhone 16 Pro · Figma Prototype (393 × 852 pt)',
+    isDesktop: false
   },
-  'gouni-storyboard': {
+  'gouni-02-onboarding': {
     project: 'gouni',
-    src: 'project_gouni.jpg',
-    badge: 'GOUNI · UX JOURNEY STORYBOARD',
-    title: '6-Stage Study-Abroad Applicant Journey Storyboard',
-    desc: 'Original illustrated UX storyboard mapping the candidate emotional journey: addressing confusion around scattered visa rules and IELTS criteria, introducing GoUni personalized planning, application milestone tracking, and confident international departure.',
-    patterns: '6-stage user narrative, problem empathy mapping, milestone tracking, emotional valence curve',
-    tokens: 'Brand Orange Line-Art (#E85A35), Warm Cream (#FAF8F5), Dark Charcoal (#1E1915)',
-    viewport: 'Illustrated Storyboard Canvas (1536 × 1024 px)',
-    isDesktop: true
+    src: 'gouni_screen_02_onboarding.png',
+    badge: 'GOUNI · SCREEN 02 · ONBOARDING',
+    title: 'Guided Onboarding — Addressing Overwhelm',
+    desc: 'Multi-step onboarding carousel acknowledging student pain points around scattered steps, missed deadlines, and confusing requirements before offering personalization.',
+    patterns: '4-step progress indicator, custom student illustration, Continue / Skip for Now hierarchy',
+    tokens: 'Active Orange Dot (#FF6B35), Neutral Surface (#FFFFFF), Soft Shadow Elevation',
+    viewport: 'iPhone 16 Pro · Figma Prototype (393 × 852 pt)',
+    isDesktop: false
+  },
+  'gouni-03-signup': {
+    project: 'gouni',
+    src: 'gouni_screen_03_signup.png',
+    badge: 'GOUNI · SCREEN 03 · ACCOUNT REGISTRATION',
+    title: 'Account Registration & Social SSO',
+    desc: 'Streamlined student signup screen featuring floating card hierarchy, password confirmation inputs, gradient primary CTA, and Google/Facebook SSO shortcuts.',
+    patterns: 'Layered card sheet, branded header cutout, gradient CTA button, OAuth providers',
+    tokens: 'Brand Orange (#FF6B35), Warm Gradient CTA, Elevated White Sheet (#FFFFFF)',
+    viewport: 'iPhone 16 Pro · Figma Prototype (393 × 852 pt)',
+    isDesktop: false
+  },
+  'gouni-04-discovery': {
+    project: 'gouni',
+    src: 'gouni_screen_04_discovery.png',
+    badge: 'GOUNI · SCREEN 04 · DISCOVERY',
+    title: 'Select Your University — Global Discovery',
+    desc: 'Primary search and recommendation interface allowing applicants to query universities, courses, or countries and filter rapidly across USA, UK, Canada, and Germany.',
+    patterns: 'Search input bar, horizontal country filter chips, ranking pill (#1 Global), bottom tab bar',
+    tokens: 'Soft Yellow Badge (#FDE68A), Warm Charcoal (#111111), Surface Light (#F7F7F7)',
+    viewport: 'iPhone 16 Pro · Figma Prototype (393 × 852 pt)',
+    isDesktop: false
+  },
+  'gouni-05-university': {
+    project: 'gouni',
+    src: 'gouni_screen_05_university.png',
+    badge: 'GOUNI · SCREEN 05 · UNIVERSITY DETAILS',
+    title: 'University Profile — University of Toronto',
+    desc: 'Institutional detail screen pairing full-bleed campus photography with an institutional heritage summary, expandable Read More control, and popular program links.',
+    patterns: 'Campus hero card, institutional narrative card, Popular Courses quick list, persistent 5-tab bar',
+    tokens: 'Warm Neutral Card (#F4F4F4), Accent Yellow Border (#FACC15), Charcoal Copy (#1A1A1A)',
+    viewport: 'iPhone 16 Pro · Figma Prototype (393 × 852 pt)',
+    isDesktop: false
+  },
+  'gouni-06-courses': {
+    project: 'gouni',
+    src: 'gouni_screen_06_courses.png',
+    badge: 'GOUNI · SCREEN 06 · COURSE DISCOVERY',
+    title: 'Course Filter & Tuition Feed',
+    desc: 'Faceted program directory filtered by discipline and degree level (STEM, Business, Arts, Bachelors), surfacing duration, annual tuition ($40,000/yr, $55,000/yr), and View Details CTAs.',
+    patterns: 'Category filter pills, program media cards, transparent tuition metadata, primary burnt-orange action',
+    tokens: 'Burnt Orange CTA (#C2410C), Active Yellow Chip (#FDE68A), Card Surface (#FFFFFF)',
+    viewport: 'iPhone 16 Pro · Figma Prototype (393 × 852 pt)',
+    isDesktop: false
+  },
+  'gouni-07-course-details': {
+    project: 'gouni',
+    src: 'gouni_screen_07_course_details.png',
+    badge: 'GOUNI · SCREEN 07 · PROGRAM SPECS',
+    title: 'B.Sc. in Computer Science — Specs & Eligibility',
+    desc: 'Structured 2x2 Bento specification grid breaking down Duration (4 Years), Tuition Fee ($40,000/yr), Course Level (Bachelor), and Eligibility (85%+) with crisp iconography.',
+    patterns: 'Bento metric cards, campus header banner, unambiguous requirement iconography',
+    tokens: 'Off-White Canvas (#F2F2F2), Pure White Cards (#FFFFFF), Orange Back Arrow (#FF6B35)',
+    viewport: 'iPhone 16 Pro · Figma Prototype (393 × 852 pt)',
+    isDesktop: false
+  },
+  'gouni-08-documents': {
+    project: 'gouni',
+    src: 'gouni_screen_08_documents.png',
+    badge: 'GOUNI · SCREEN 08 · DOCUMENT MANAGEMENT',
+    title: 'Upload Your Credentials & Stepper',
+    desc: 'Multi-stage document checklist (Personal info → Documents → Review → Submit) showing verified Passport_final.pdf upload state alongside Transcripts and SOP upload cards.',
+    patterns: 'Top progress stepper, green verified status rail, clear document action cards',
+    tokens: 'Verified Green (#10B981), Burnt Orange Label (#C2410C), Elevated White Card (#FFFFFF)',
+    viewport: 'iPhone 16 Pro · Figma Prototype (393 × 852 pt)',
+    isDesktop: false
+  },
+  'gouni-09-submitted': {
+    project: 'gouni',
+    src: 'gouni_screen_09_submitted.png',
+    badge: 'GOUNI · SCREEN 09 · SUBMISSION TRACKER',
+    title: 'Review & Submit — Live Application Status',
+    desc: 'Reassuring confirmation screen validating successful submission to the University of Toronto paired with a chronological Application Status tracker (Submitted → Under Review → Decision).',
+    patterns: 'Confirmation feedback glyph, vertical timeline stepper, milestone timestamps',
+    tokens: 'Success Green (#22C55E), Timeline Orange (#F97316), Pending Amber (#FACC15)',
+    viewport: 'iPhone 16 Pro · Figma Prototype (393 × 852 pt)',
+    isDesktop: false
+  },
+  'gouni-10-predeparture': {
+    project: 'gouni',
+    src: 'gouni_screen_10_predeparture.png',
+    badge: 'GOUNI · SCREEN 10 · PRE-DEPARTURE',
+    title: "You're Going to Canada — Acceptance & Prep",
+    desc: 'Celebratory acceptance state congratulating the student on their University of Toronto offer and transitioning smoothly into pre-departure planning with Start Planning CTA.',
+    patterns: 'Personalized congratulatory header, Start Planning action button, campus photography',
+    tokens: 'Warm Peach Cream (#FDFBF9), Brand Orange Accent (#F97316), Terracotta CTA (#C2410C)',
+    viewport: 'iPhone 16 Pro · Figma Prototype (393 × 852 pt)',
+    isDesktop: false
+  },
+  'gouni-11-community': {
+    project: 'gouni',
+    src: 'gouni_screen_11_community.png',
+    badge: 'GOUNI · SCREEN 11 · COMMUNITY',
+    title: 'Find Your Community — Groups & Cultural Events',
+    desc: 'Peer belonging interface helping incoming international students connect with cohorts ("Indians in Toronto", academic study groups) and discover cultural gatherings and events.',
+    patterns: 'Horizontal group carousel, cohort cards, Upcoming Events feed, 5-tab navigation',
+    tokens: 'Pure White Cards (#FFFFFF), Warm Orange Highlights (#FF6B35), Crisp Photography',
+    viewport: 'iPhone 16 Pro · Figma Prototype (393 × 852 pt)',
+    isDesktop: false
   },
 
   // ===================== THE HEALING CIRCLE =====================
@@ -360,7 +459,19 @@ const projectScreenRegistry = {
 
 // Project Groups for Next/Prev Navigation
 const projectGroups = {
-  gouni: ['gouni-components', 'gouni-storyboard'],
+  gouni: [
+    'gouni-01-welcome',
+    'gouni-02-onboarding',
+    'gouni-03-signup',
+    'gouni-04-discovery',
+    'gouni-05-university',
+    'gouni-06-courses',
+    'gouni-07-course-details',
+    'gouni-08-documents',
+    'gouni-09-submitted',
+    'gouni-10-predeparture',
+    'gouni-11-community'
+  ],
   healing: ['hc-mobile', 'hc-dashboard', 'hc-rituals', 'hc-interviews', 'hc-concept', 'hc-flow'],
   pawbridge: ['pb-operations', 'pb-verification', 'pb-rescue', 'pb-psychology']
 };
