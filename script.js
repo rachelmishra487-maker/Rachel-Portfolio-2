@@ -409,49 +409,71 @@ const projectScreenRegistry = {
     isDesktop: true
   },
 
-  // ===================== PAWBRIDGE =====================
-  'pb-operations': {
+  // ===================== PAWBRIDGE (NEW LIVE PROTOTYPE SCREENS) =====================
+  'pb-home': {
     project: 'pawbridge',
-    src: 'project_pawbridge.png',
-    badge: 'PAWBRIDGE · OPERATIONS OS',
-    title: 'Shelter Operations OS & Live Intake Triage',
-    desc: 'High-density desktop application (1440×1024) designed for shelter intake managers: keyboard-first triage shortcut execution, real-time kennel capacity allocation, and medical isolation tracking.',
-    patterns: 'Keyboard-first triage shortcuts, live kennel grid matrix, patient intake stepper, multi-tab medical chart',
-    tokens: 'Forest Green (#2E4032), Terracotta (#E97845), Surface Crisp (#FAF9F6)',
-    viewport: 'Desktop High-Density (1440 × 1024 px)',
+    src: 'pawbridge_new_home.png',
+    badge: 'PAWBRIDGE · HOME & TRUST HERO',
+    title: 'Trust-First Discovery Homepage',
+    desc: 'Flagship landing page introducing PawBridge with upfront statutory credential highlights (Trust Deed, PAN & 12A/80G), shelter search, and direct itemized support pathways.',
+    patterns: 'Floating verification cards, combined search bar, 12A/80G clarity chips',
+    tokens: 'Warm Cream (#FAF6F0), Terracotta Coral (#E68B58), Deep Olive (#536347)',
+    viewport: 'Live Web Prototype (1440 × 900 px)',
     isDesktop: true
   },
-  'pb-verification': {
+  'pb-directory': {
     project: 'pawbridge',
-    src: 'project_pawbridge_verification.svg',
-    badge: 'PAWBRIDGE · GOVERNANCE & AUDIT',
-    title: 'NGO Trust & AWBI Verification Audit Engine',
-    desc: 'Full governance and verification dashboard linking veterinary clinic bills, Animal Welfare Board of India (AWBI) certifications, and 12A/80G tax receipt disbursements to public transparency reports.',
-    patterns: 'Audit checklist stepper, blockchain expense hash verification, multi-tier credential badges',
-    tokens: 'Trust Emerald (#10B981), Amber Review (#F59E0B), Charcoal Surface (#243026)',
-    viewport: 'Desktop Governance Portal (1200 × 800 px)',
+    src: 'pawbridge_new_directory.png',
+    badge: 'PAWBRIDGE · EXPLORE NGOS',
+    title: 'Directory of Grassroots Animal Shelters',
+    desc: 'Searchable, multi-city shelter directory enabling supporters to filter verified community shelters by city (Pune, Bengaluru, Jaipur, Hyderabad), 12A/80G readiness, and remote participation options.',
+    patterns: 'City filter pills, capability toggles, shelter discovery grid',
+    tokens: 'Earth Olive (#536347), Terracotta Action (#E68B58), Soft Card Surface (#FFFFFF)',
+    viewport: 'Live Web Prototype (1440 × 900 px)',
     isDesktop: true
   },
-  'pb-rescue': {
+  'pb-ngo-profile': {
     project: 'pawbridge',
-    src: 'project_pawbridge_mobile.svg',
-    badge: 'PAWBRIDGE · MOBILE FIELD RESCUE',
-    title: 'SOS Field Rescue & Trauma Triage Mobile App',
-    desc: 'Critical field ambulance mobile application featuring live radar GPS beacon tracking, severe trauma scoring (Grade 1-4), emergency ambulance dispatch, and quick photo intake.',
-    patterns: 'Live GPS radar pulse, one-tap emergency ambulance dispatch, veterinary triage category pills',
-    tokens: 'Emergency Red (#EF4444), Tactical Forest (#243026), Titanium Chassis (#E8E2D8)',
-    viewport: 'iPhone 16 Pro (393 × 852 pt)',
-    isDesktop: false
+    src: 'pawbridge_new_ngo_profile.png',
+    badge: 'PAWBRIDGE · STATUTORY TRUST',
+    title: 'NGO Profile & Statutory Verification Checklist',
+    desc: 'Dedicated organization dossier (Asha Stray Care Collective, Pune) pairing transparent verification checklists (Trust Deed, PAN, 12A/80G, Municipal Lease) with gate supply shipping logistics.',
+    patterns: 'Multi-tab profile architecture, verification checklist card, direct supply shipping guide',
+    tokens: 'Muted Sage (#E8ECE5), Warm Peach (#FDF1E8), Deep Forest (#243026)',
+    viewport: 'Live Web Prototype (1440 × 900 px)',
+    isDesktop: true
   },
-  'pb-psychology': {
+  'pb-rescues': {
     project: 'pawbridge',
-    src: 'project_pawbridge_presentation.png',
-    badge: 'PAWBRIDGE · USER RESEARCH',
-    title: 'Supporter Psychology & Donor Hesitation Study',
-    desc: 'Empirical user research analyzing psychological barriers that prevent animal lovers from donating: lack of outcome visibility, fake NGOs, and emotional desensitization.',
-    patterns: 'Donor psychological barrier funnel, trust milestone taxonomy, evidence disclosure framework',
-    tokens: 'Warm Ivory (#F8F3EA), Muted Mauve (#76518E), Deep Plum (#38243E)',
-    viewport: 'Research Deck (1440 × 900 px)',
+    src: 'pawbridge_new_rescues.png',
+    badge: 'PAWBRIDGE · RECOVERY JOURNAL',
+    title: 'Rescue Stories & Post-Op Recovery Journal',
+    desc: 'Emotional closure feed showcasing chronological medical recovery timelines (Day 01 — Day 08 — Day 18) so donors and volunteers can follow each animal from initial trauma through rehabilitation.',
+    patterns: 'Featured case editorial card, chronological day-milestone logger',
+    tokens: 'Editorial Serif Headings, Warm Peach Card Surface, Terracotta Eyebrows',
+    viewport: 'Live Web Prototype (1440 × 900 px)',
+    isDesktop: true
+  },
+  'pb-get-involved': {
+    project: 'pawbridge',
+    src: 'pawbridge_new_get_involved.png',
+    badge: 'PAWBRIDGE · MULTI-MODAL SUPPORT',
+    title: 'Get Involved — Accessible Participation Paths',
+    desc: 'Inclusive engagement guide offering four clear contribution modes—Donate, Send Supplies, Volunteer Locally, and Help Remotely—ensuring comfort barriers never block animal welfare support.',
+    patterns: '4-mode participation pills, action-first split hero, itemized care checklist',
+    tokens: 'Soft Cream (#FAF6F0), Warm Terracotta (#E68B58), Charcoal Copy (#222222)',
+    viewport: 'Live Web Prototype (1440 × 900 px)',
+    isDesktop: true
+  },
+  'pb-donate': {
+    project: 'pawbridge',
+    src: 'pawbridge_new_donate.png',
+    badge: 'PAWBRIDGE · ITEMIZED SUPPORT',
+    title: 'Direct Shelter Support & Unit Sponsorships',
+    desc: 'Transparent support checkout focused on specific, tangible shelter items—such as Post-Op Adult Nutrition Sacks (INR 1,450/unit) and Sterile Dressing Packs (INR 420/unit)—with live unit selectors.',
+    patterns: 'Category filter bar, real-time unit funding progress meter, 1/2/5 unit selector pills',
+    tokens: 'High-Priority Coral, Olive Progress Track, Elevated White Cards (#FFFFFF)',
+    viewport: 'Live Web Prototype (1440 × 900 px)',
     isDesktop: true
   },
 
@@ -473,7 +495,7 @@ const projectGroups = {
     'gouni-11-community'
   ],
   healing: ['hc-mobile', 'hc-dashboard', 'hc-rituals', 'hc-interviews', 'hc-concept', 'hc-flow'],
-  pawbridge: ['pb-operations', 'pb-verification', 'pb-rescue', 'pb-psychology']
+  pawbridge: ['pb-home', 'pb-directory', 'pb-ngo-profile', 'pb-rescues', 'pb-get-involved', 'pb-donate']
 };
 
 let currentActiveGroup = 'gouni';
@@ -668,52 +690,7 @@ if (hcTabs.length && hcMainImg) {
   });
 }
 
-// 9. PawBridge Real Screen Switcher
-const pbTabs = document.querySelectorAll('.pb-tab, .pb-thumb');
-const pbMainImg = document.getElementById('pbMainScreen');
-const pbCaption = document.getElementById('pbScreenCaption');
-
-if (pbTabs.length && pbMainImg) {
-  const pbScreens = {
-    workspace: {
-      src: 'project_pawbridge.png',
-      alt: 'PawBridge Desktop Operations Workspace & Shelter Intake Dashboard',
-      caption: '<strong>Real Project Artifact:</strong> High-fidelity desktop operations workspace (1440×1024) featuring patient admission, live kennel capacity management, and medical case tracking.'
-    },
-    research: {
-      src: 'project_pawbridge_presentation.png',
-      alt: 'PawBridge Supporter Psychology & Field Research Presentation',
-      caption: '<strong>UX Research Artifact:</strong> In-depth field research analyzing supporter hesitation, donor trust barriers, and the psychological progression from discovery to verifiable support.'
-    }
-  };
-
-  pbTabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      const screenKey = tab.dataset.screen;
-      if (!pbScreens[screenKey]) return;
-
-      document.querySelectorAll('.pb-tab, .pb-thumb').forEach(btn => {
-        if (btn.dataset.screen === screenKey) {
-          btn.classList.add('active');
-        } else {
-          btn.classList.remove('active');
-        }
-      });
-
-      pbMainImg.style.opacity = '0.2';
-      setTimeout(() => {
-        pbMainImg.src = pbScreens[screenKey].src;
-        pbMainImg.alt = pbScreens[screenKey].alt;
-        pbMainImg.style.opacity = '1';
-        if (pbCaption) {
-          pbCaption.innerHTML = pbScreens[screenKey].caption;
-        }
-      }, 150);
-    });
-  });
-}
-
-// 10. Interactive Figma Token & Component Sandbox (Both Homepage & Playground)
+// 9. Interactive Figma Token & Component Sandbox (Both Homepage & Playground)
 const initTokenSandbox = () => {
   const statePills = document.querySelectorAll('#statePills .sandbox-btn-pill');
   const colorSwatches = document.querySelectorAll('#colorSwatches .swatch-item-btn, #colorSwatches .swatch-circle');

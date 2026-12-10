@@ -4034,34 +4034,34 @@ body.subpage main.section-light {
   object-fit: contain;
 }
 
-/* 2. PawBridge Stage: Side-by-side Coordinated Dual-Device Showcase */
+/* 2. PawBridge Stage: Prominent Single-Hero Showcase + 6-Page Platform Gallery */
 .pb-stage-composition {
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
-  gap: clamp(1rem, 2.5vw, 2.5rem);
   width: 100%;
   padding: 1.2rem 0 0.8rem 0;
   position: relative;
 }
 
 .pb-desktop-mockup {
-  flex: 1 1 70%;
-  max-width: 780px;
-  background: #243026;
+  flex: 1 1 100%;
+  max-width: 960px;
+  width: 100%;
+  background: #FAF6F0;
   border-radius: 18px;
   overflow: hidden;
-  box-shadow: 0 24px 60px rgba(33, 24, 18, 0.35);
-  border: 1.5px solid rgba(233, 120, 69, 0.35);
+  box-shadow: 0 24px 60px rgba(45, 26, 36, 0.16);
+  border: 1.5px solid rgba(233, 79, 145, 0.25);
   cursor: pointer;
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.3s ease;
   position: relative;
 }
 
 .pb-desktop-mockup:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 34px 80px rgba(33, 24, 18, 0.50);
-  border-color: rgba(233, 120, 69, 0.60);
+  transform: translateY(-6px);
+  box-shadow: 0 32px 76px rgba(45, 26, 36, 0.24);
+  border-color: rgba(233, 79, 145, 0.55);
 }
 
 .pb-desktop-mockup img {
@@ -4072,34 +4072,30 @@ body.subpage main.section-light {
   object-fit: contain;
 }
 
-.pb-mobile-mockup {
-  flex: 0 0 clamp(190px, 22vw, 250px);
-  position: relative;
-  right: auto;
-  bottom: auto;
-  cursor: pointer;
-  z-index: 10;
-  filter: drop-shadow(0 24px 50px rgba(30, 18, 12, 0.55)) drop-shadow(0 6px 14px rgba(233, 120, 69, 0.25));
-  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), filter 0.4s ease;
+.pb-pages-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.6rem;
 }
 
-.pb-mobile-mockup:hover {
-  transform: translateY(-16px) scale(1.04);
-  filter: drop-shadow(0 34px 68px rgba(30, 18, 12, 0.70)) drop-shadow(0 10px 22px rgba(233, 120, 69, 0.40));
-}
-
-.pb-mobile-mockup img {
-  display: block;
-  width: 100%;
+.pb-pages-grid .inside-card-preview.desktop-preview {
   height: auto;
-  aspect-ratio: 440 / 900;
+  aspect-ratio: 1440 / 900;
+  padding: 0.7rem;
+  background: linear-gradient(180deg, #FAF6F0 0%, #FFF3EC 100%);
+}
+
+.pb-pages-grid .inside-card-preview.desktop-preview img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
   object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(45, 26, 36, 0.10);
 }
 
 .hc-desktop-mockup:hover .device-hover-badge,
 .hc-mobile-mockup:hover .device-hover-badge,
-.pb-desktop-mockup:hover .device-hover-badge,
-.pb-mobile-mockup:hover .device-hover-badge {
+.pb-desktop-mockup:hover .device-hover-badge {
   opacity: 1;
   visibility: visible;
   transform: translateY(2px);
@@ -4123,7 +4119,8 @@ body.subpage main.section-light {
    RESPONSIVE ADAPTATIONS FOR ALL SHOWCASES & GRIDS
    ========================================================================== */
 @media (max-width: 1100px) {
-  .inside-screens-grid {
+  .inside-screens-grid,
+  .pb-pages-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.25rem;
   }
@@ -4209,7 +4206,8 @@ body.subpage main.section-light {
     max-width: 100%;
     transform: none !important;
   }
-  .inside-screens-grid {
+  .inside-screens-grid,
+  .pb-pages-grid {
     grid-template-columns: 1fr;
     gap: 1.25rem;
   }
@@ -4222,6 +4220,10 @@ body.subpage main.section-light {
   }
   .inside-card-preview.desktop-preview {
     height: 200px;
+  }
+  .pb-pages-grid .inside-card-preview.desktop-preview {
+    height: auto;
+    aspect-ratio: 1440 / 900;
   }
   .inside-card-preview.mobile-preview {
     height: 200px;
