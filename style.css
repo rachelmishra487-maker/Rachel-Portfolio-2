@@ -4131,6 +4131,19 @@ body.subpage main.section-light {
 }
 
 /* Research & Interface Exploration (USDR Figma Screens inside Healing Circle) */
+.usdr-exploration-section {
+  scroll-margin-top: 96px;
+}
+
+.usdr-exploration-section .inside-eyebrow-row {
+  flex-wrap: wrap;
+  gap: 0.55rem 0.9rem;
+}
+
+.usdr-exploration-section .inside-pill {
+  white-space: nowrap;
+}
+
 .inside-screens-grid.usdr-screens-grid {
   grid-template-columns: repeat(2, 1fr);
   gap: 1.75rem;
