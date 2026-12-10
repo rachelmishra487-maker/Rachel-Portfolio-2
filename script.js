@@ -341,71 +341,27 @@ const projectScreenRegistry = {
     isDesktop: false
   },
 
-  // ===================== THE HEALING CIRCLE =====================
-  'hc-mobile': {
+  // ===================== THE HEALING CIRCLE (FIGMA USDR SCREENS) =====================
+  'hc-usdr-cover': {
     project: 'healing',
-    src: 'project_healing_circle_mobile.svg',
-    badge: 'THE HEALING CIRCLE · CLINICAL COMPANION',
-    title: 'Doctor Shift Decompression & Micro-Rituals',
-    desc: 'Low-cognitive-load smartphone application built for hospital physicians on active duty: 1-min vagus nerve breathing reset, soundscape debriefing, cognitive saturation telemetry, and Sanctuary Pod bookings.',
-    patterns: 'Vagal nerve reset wheel, cognitive load gauge, acoustic soundscape player, 1-tap debrief pod booking',
-    tokens: 'Clinical Lime (#D4FF00), Electric Violet (#76518E), Dark Ambient (#0E1116)',
-    viewport: 'iPhone 16 Pro (393 × 852 pt)',
-    isDesktop: false
-  },
-  'hc-dashboard': {
-    project: 'healing',
-    src: 'project_healing_circle_dashboard.svg',
-    badge: 'THE HEALING CIRCLE · HOSPITAL TELEMETRY',
-    title: 'Clinical Staff Cognitive Load & Burnout Telemetry',
-    desc: 'High-density administrative telemetry dashboard designed for ICU and emergency medicine department heads, tracking physician shift saturation, mandatory debrief compliance, and restorative pod occupancy in real time.',
-    patterns: 'Ward saturation meters, Code Blue stress telemetry, debrief room occupancy grid, nurse/doctor shift distribution',
-    tokens: 'Hospital Status Lime (#D4FF00), Warning Amber (#F59E0B), Critical Red (#EF4444), Dark Surface (#111620)',
-    viewport: 'Desktop Hospital Dashboard (1200 × 800 px)',
+    src: 'hc_figma_00_cover.png',
+    badge: 'HEALING CIRCLE · FIGMA USDR COVER',
+    title: 'Digital Overload and Tech Burnout — USDR Study',
+    desc: 'Opening Figma research deck frame introducing the User Studies and Design Research (USDR) investigation led collaboratively by Rachel Mishra and Vidhi Ambade.',
+    patterns: 'Minimalist typographic title stage, soft ambient indigo gradient, minimal battery icon motif',
+    tokens: 'Deep Midnight Indigo (#0D0A2A), Violet Glow (#9333EA), Pure White Display Sans',
+    viewport: 'Figma USDR Research Frame (1920 × 1080 px)',
     isDesktop: true
   },
-  'hc-rituals': {
+  'hc-usdr-objective': {
     project: 'healing',
-    src: 'project_healing_circle_rituals.svg',
-    badge: 'THE HEALING CIRCLE · SPATIAL BLUEPRINT',
-    title: 'Physical Debrief Sanctuary & 4 Clinical Micro-Rituals',
-    desc: 'Architectural specifications for sound-dampened hospital recovery pods featuring 2700K indirect circadian lighting, tactile weighted grounding stones, biophilic greens, and structured non-digital decompression rituals.',
-    patterns: 'Circadian lighting timeline, acoustic dampening blueprint, tactile sensory anchors, 4-step debrief protocol',
-    tokens: 'Warm Amber (2700K), Deep Plum (#38243E), Restorative Sage (#4E6B50)',
-    viewport: 'Systems Design Blueprint',
-    isDesktop: true
-  },
-  'hc-interviews': {
-    project: 'healing',
-    src: 'project_healing_circle_interviews.svg',
-    badge: 'THE HEALING CIRCLE · FIELD RESEARCH',
-    title: 'Doctor Qualitative Research & Persona Synthesis',
-    desc: 'Contextual qualitative inquiries conducted with clinical specialists (Dr. Bhushan, Gastroenterology; Dr. Anushka, Pediatrics; Dr. Vipul, Forensic Medicine) documenting coping strategies, administrative overload, and acute screen aversion.',
-    patterns: 'Qualitative affinity clusters, clinician empathy matrices, cognitive overload journey curves',
-    tokens: 'Soft Blush (#F7E9E9), Muted Mauve (#76518E), Deep Plum (#38243E)',
-    viewport: 'Qualitative Research Synthesis',
-    isDesktop: true
-  },
-  'hc-concept': {
-    project: 'healing',
-    src: 'project_healing_circle_concept.svg',
-    badge: 'THE HEALING CIRCLE · ECOSYSTEM ARCHITECTURE',
-    title: 'Concentric Well-being Ecosystem Architecture',
-    desc: 'System model establishing the boundary between inner non-digital physical decompression (sacred personal space) and outer institutional support layers.',
-    patterns: 'Concentric systems topology, boundary protection protocols, multi-tier touchpoint mapping',
-    tokens: 'Ivory Base (#F8F3EA), Dusty Rose (#D85C85), Muted Mauve (#76518E)',
-    viewport: 'Ecosystem Architecture Model',
-    isDesktop: true
-  },
-  'hc-flow': {
-    project: 'healing',
-    src: 'project_healing_circle_flow.svg',
-    badge: 'THE HEALING CIRCLE · JOURNEY MAP',
-    title: '5-Stage Clinical Recovery & Recalibration Flow',
-    desc: 'End-to-end journey mapping from critical clinical trauma event (Code Blue, patient loss) through automated peer prompt, sanctuary pause, reflective debrief, and long-term shift load recalibration.',
-    patterns: 'Emotional valence curve, trauma intervention triggers, institutional feedback loops',
-    tokens: 'Deep Plum (#38243E), Burnt Orange (#E97845), Warm Ivory (#F8F3EA)',
-    viewport: 'Service Design Flow',
+    src: 'hc_figma_00_objective.png',
+    badge: 'HEALING CIRCLE · RESEARCH OBJECTIVE',
+    title: 'Research Objective — Mindful Digital Experiences',
+    desc: 'Study objective frame defining the investigation into how excessive screen usage affects users’ mental, physical, and emotional well-being and where mindful UX interventions fit.',
+    patterns: 'Split editorial objective statement, stylized user silhouette wireframe card',
+    tokens: 'Midnight Indigo (#120E36), Violet Highlight (#A855F7), Soft Magenta Accent',
+    viewport: 'Figma USDR Research Frame (1920 × 1080 px)',
     isDesktop: true
   },
   'hc-usdr-survey-usage': {
@@ -583,12 +539,8 @@ const projectGroups = {
     'gouni-11-community'
   ],
   healing: [
-    'hc-mobile',
-    'hc-dashboard',
-    'hc-rituals',
-    'hc-interviews',
-    'hc-concept',
-    'hc-flow',
+    'hc-usdr-cover',
+    'hc-usdr-objective',
     'hc-usdr-survey-usage',
     'hc-usdr-survey-triggers',
     'hc-usdr-interviews',
@@ -738,62 +690,7 @@ if (gouniPhonesStage) {
   });
 }
 
-// 8. The Healing Circle Real Screen Switcher
-const hcTabs = document.querySelectorAll('.hc-tab, .hc-thumb');
-const hcMainImg = document.getElementById('hcMainScreen');
-const hcCaption = document.getElementById('hcScreenCaption');
-
-if (hcTabs.length && hcMainImg) {
-  const hcScreens = {
-    concept: {
-      src: 'project_healing_circle_concept.svg',
-      alt: 'The Healing Circle Concept Diagram & Ecosystem Architecture',
-      caption: '<strong>Real Academic Artifact:</strong> Concentric Healing Circle architecture separating the inner physical recovery sanctuary (Debrief zones, micro-rituals, peer circles) from the outer organizational layer.'
-    },
-    interviews: {
-      src: 'project_healing_circle_interviews.svg',
-      alt: 'Primary Doctor Interviews & Clinical Personas',
-      caption: '<strong>Primary Doctor Field Research:</strong> Qualitative interviews with Dr. Bhushan (Gastroenterology), Dr. Anushka (Pediatrics), and Dr. Vipul (Forensic Medicine) revealing empathy fatigue and need for non-judgmental decompression.'
-    },
-    rituals: {
-      src: 'project_healing_circle_rituals.svg',
-      alt: 'Physical Debrief Sanctuary & 4 Clinical Micro-Rituals',
-      caption: '<strong>Sanctuary & Micro-Rituals:</strong> Sound-dampened restorative rooms featuring 2700K lighting, biophilic greens, 1-min vagus nerve breathing reset, and anonymous gratitude reflection stations.'
-    },
-    flow: {
-      src: 'project_healing_circle_flow.svg',
-      alt: '5-Stage Interaction Touchpoints & End-to-End Hospital Flow Map',
-      caption: '<strong>End-to-End Hospital Flow:</strong> 5-stage transformation turning acute traumatic events into debrief pauses, peer reflection, and weekly hospital scheduling adjustments.'
-    }
-  };
-
-  hcTabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      const screenKey = tab.dataset.screen;
-      if (!hcScreens[screenKey]) return;
-
-      document.querySelectorAll('.hc-tab, .hc-thumb').forEach(btn => {
-        if (btn.dataset.screen === screenKey) {
-          btn.classList.add('active');
-        } else {
-          btn.classList.remove('active');
-        }
-      });
-
-      hcMainImg.style.opacity = '0.2';
-      setTimeout(() => {
-        hcMainImg.src = hcScreens[screenKey].src;
-        hcMainImg.alt = hcScreens[screenKey].alt;
-        hcMainImg.style.opacity = '1';
-        if (hcCaption) {
-          hcCaption.innerHTML = hcScreens[screenKey].caption;
-        }
-      }, 150);
-    });
-  });
-}
-
-// 9. Interactive Figma Token & Component Sandbox (Both Homepage & Playground)
+// 8. Interactive Figma Token & Component Sandbox (Both Homepage & Playground)
 const initTokenSandbox = () => {
   const statePills = document.querySelectorAll('#statePills .sandbox-btn-pill');
   const colorSwatches = document.querySelectorAll('#colorSwatches .swatch-item-btn, #colorSwatches .swatch-circle');

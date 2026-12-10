@@ -4021,6 +4021,46 @@ body.subpage main.section-light {
   object-fit: contain;
 }
 
+/* Healing Circle USDR Figma Featured Hero Grid */
+.hc-figma-hero-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+  padding: 0.9rem 0 0.5rem;
+}
+
+.hc-featured-frame {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #120E36;
+  border: 1.5px solid rgba(223, 74, 122, 0.28);
+  box-shadow: 0 20px 48px rgba(32, 16, 48, 0.22);
+  aspect-ratio: 16 / 9;
+  cursor: pointer;
+  transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.38s ease, border-color 0.3s ease;
+}
+
+.hc-featured-frame:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 28px 60px rgba(32, 16, 48, 0.32);
+  border-color: rgba(233, 79, 145, 0.55);
+}
+
+.hc-featured-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hc-featured-frame:hover .device-hover-badge {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(2px);
+}
+
 /* 2. PawBridge Stage: Prominent Single-Hero Showcase + 6-Page Platform Gallery */
 .pb-stage-composition {
   display: flex;
@@ -4186,6 +4226,11 @@ body.subpage main.section-light {
     flex-direction: column;
     align-items: center;
     gap: 1.75rem;
+  }
+
+  .hc-figma-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
   }
 
   .hc-desktop-mockup,
