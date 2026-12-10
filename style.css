@@ -1979,8 +1979,8 @@ body.cursor-hover .cursor-ring {
 }
 
 .playground-preview-frame.playground-video-frame {
-  background: #FFFFFF;
-  padding: 0.45rem;
+  background: #000000;
+  padding: 0.35rem 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1992,8 +1992,7 @@ body.cursor-hover .cursor-ring {
   object-fit: contain;
   object-position: center center;
   display: block;
-  background: #FFFFFF;
-  border-radius: calc(var(--radius-sm) - 4px);
+  background: #000000;
   pointer-events: none;
   transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
