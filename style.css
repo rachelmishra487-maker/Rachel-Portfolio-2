@@ -4093,6 +4093,29 @@ body.subpage main.section-light {
   box-shadow: 0 6px 18px rgba(45, 26, 36, 0.10);
 }
 
+.device-hover-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(45, 26, 36, 0.94);
+  color: #FFFFFF;
+  padding: 0.4rem 0.95rem;
+  border-radius: 20px;
+  font-family: var(--ff-display);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(8px);
+  z-index: 30;
+}
+
 .hc-desktop-mockup:hover .device-hover-badge,
 .hc-mobile-mockup:hover .device-hover-badge,
 .pb-desktop-mockup:hover .device-hover-badge {
@@ -4115,12 +4138,17 @@ body.subpage main.section-light {
   margin-top: 2rem;
 }
 
+.inside-screens-grid.pb-pages-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.65rem;
+}
+
 /* ==========================================================================
    RESPONSIVE ADAPTATIONS FOR ALL SHOWCASES & GRIDS
    ========================================================================== */
 @media (max-width: 1100px) {
   .inside-screens-grid,
-  .pb-pages-grid {
+  .inside-screens-grid.pb-pages-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 1.25rem;
   }
@@ -4207,7 +4235,7 @@ body.subpage main.section-light {
     transform: none !important;
   }
   .inside-screens-grid,
-  .pb-pages-grid {
+  .inside-screens-grid.pb-pages-grid {
     grid-template-columns: 1fr;
     gap: 1.25rem;
   }
