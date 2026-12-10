@@ -1986,6 +1986,11 @@ body.cursor-hover .cursor-ring {
   justify-content: center;
 }
 
+.playground-preview-frame.playground-video-frame.playground-3d-video-frame {
+  background: #3D3D3D;
+  padding: 0;
+}
+
 .playground-preview-frame.playground-video-frame video {
   width: 100%;
   height: 100%;
@@ -1995,6 +2000,10 @@ body.cursor-hover .cursor-ring {
   background: #000000;
   pointer-events: none;
   transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.playground-preview-frame.playground-video-frame.playground-3d-video-frame video {
+  background: #3D3D3D;
 }
 
 .playground-card:hover .playground-preview-frame img {
