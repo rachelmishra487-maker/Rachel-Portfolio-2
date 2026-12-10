@@ -573,20 +573,7 @@ body.cursor-hover .cursor-ring {
   box-shadow: 0 8px 24px rgba(223, 74, 122, 0.28);
 }
 
-.btn-canva {
-  background: #FFF8F7;
-  color: var(--deep-plum) !important;
-  border: 1.5px solid var(--pop-orange);
-  box-shadow: 0 4px 14px rgba(255, 107, 53, 0.14);
-}
-
-.btn-canva:hover {
-  background: #FFF0E8;
-  color: var(--pop-orange) !important;
-  border-color: #E0531B;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.25);
-}
+/* Secondary Buttons */
 
 /* ---------- 7. CONTINUOUS EDITORIAL MARQUEE ---------- */
 .marquee-wrapper {
@@ -4143,6 +4130,28 @@ body.subpage main.section-light {
   gap: 1.65rem;
 }
 
+/* Research & Interface Exploration (USDR Figma Screens inside Healing Circle) */
+.inside-screens-grid.usdr-screens-grid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+}
+
+.usdr-screens-grid .inside-card-preview.desktop-preview {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  padding: 0.65rem;
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.14) 0%, rgba(244, 163, 199, 0.14) 55%, rgba(255, 155, 84, 0.10) 100%);
+}
+
+.usdr-screens-grid .inside-card-preview.desktop-preview img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 8px 22px rgba(28, 18, 48, 0.18);
+}
+
 /* ==========================================================================
    RESPONSIVE ADAPTATIONS FOR ALL SHOWCASES & GRIDS
    ========================================================================== */
@@ -4235,7 +4244,8 @@ body.subpage main.section-light {
     transform: none !important;
   }
   .inside-screens-grid,
-  .inside-screens-grid.pb-pages-grid {
+  .inside-screens-grid.pb-pages-grid,
+  .inside-screens-grid.usdr-screens-grid {
     grid-template-columns: 1fr;
     gap: 1.25rem;
   }
@@ -4252,6 +4262,10 @@ body.subpage main.section-light {
   .pb-pages-grid .inside-card-preview.desktop-preview {
     height: auto;
     aspect-ratio: 1440 / 900;
+  }
+  .usdr-screens-grid .inside-card-preview.desktop-preview {
+    height: auto;
+    aspect-ratio: 16 / 9;
   }
   .inside-card-preview.mobile-preview {
     height: 200px;

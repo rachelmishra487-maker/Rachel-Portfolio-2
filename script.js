@@ -408,6 +408,94 @@ const projectScreenRegistry = {
     viewport: 'Service Design Flow',
     isDesktop: true
   },
+  'hc-usdr-survey-usage': {
+    project: 'healing',
+    src: 'hc_figma_01_survey_usage.png',
+    badge: 'HEALING CIRCLE · FIGMA USDR · 01',
+    title: 'Survey Findings — Daily Screen Time & Fatigue',
+    desc: 'Quantitative survey synthesis revealing 6–8+ hours of daily device usage across smartphones (50%) and laptops (33%), with 9 out of 10 respondents experiencing mental fatigue.',
+    patterns: 'Donut breakdown charts, device distribution metrics, activity comparison bars',
+    tokens: 'Midnight Indigo (#120E36), Violet (#9333EA), Cyan Accent (#67E8F9)',
+    viewport: 'Figma USDR Research Frame (1920 × 1080 px)',
+    isDesktop: true
+  },
+  'hc-usdr-survey-triggers': {
+    project: 'healing',
+    src: 'hc_figma_02_survey_triggers.png',
+    badge: 'HEALING CIRCLE · FIGMA USDR · 02',
+    title: 'Survey Findings — Doomscrolling & Physical Effects',
+    desc: 'Behavioral patterns mapping 77% doomscrolling prevalence, frequent app switching (59% combined), notification triggers (social media 40%), and eye strain / sleep disruption.',
+    patterns: 'Habit loop metrics, distraction source hierarchy, physical symptom bars',
+    tokens: 'Deep Navy (#120E36), Electric Purple (#9333EA), Cobalt Gradient (#3B82F6)',
+    viewport: 'Figma USDR Research Frame (1920 × 1080 px)',
+    isDesktop: true
+  },
+  'hc-usdr-interviews': {
+    project: 'healing',
+    src: 'hc_figma_03_interviews.png',
+    badge: 'HEALING CIRCLE · FIGMA USDR · 03',
+    title: 'Key Findings from User Interviews',
+    desc: 'Qualitative interview synthesis contrasting a 21-year-old college student struggling with late-night scrolling against a 28-year-old remote worker seeking stronger tech boundaries.',
+    patterns: 'Comparative persona quote cards, dual-column interview synthesis',
+    tokens: 'Deep Indigo Canvas (#120E36), Glowing Glass Cards, White Editorial Type',
+    viewport: 'Figma USDR Research Frame (1920 × 1080 px)',
+    isDesktop: true
+  },
+  'hc-usdr-persona': {
+    project: 'healing',
+    src: 'hc_figma_04_persona.png',
+    badge: 'HEALING CIRCLE · FIGMA USDR · 04',
+    title: 'User Persona — Aisha Verma (Age 22)',
+    desc: 'Primary persona profile capturing behaviors, mindful routine needs, and daily pain points around notification overload, eye strain, and constant app-switching.',
+    patterns: 'Centered arched portrait card, Behaviors / Needs / Frustrations columns',
+    tokens: 'Soft Violet Arch (#5B21B6), Lavender Glow (#C4B5FD), Crisp White Copy',
+    viewport: 'Figma USDR Research Frame (1920 × 1080 px)',
+    isDesktop: true
+  },
+  'hc-usdr-empathy': {
+    project: 'healing',
+    src: 'hc_figma_05_empathy_map.png',
+    badge: 'HEALING CIRCLE · FIGMA USDR · 05',
+    title: 'Empathy Map — Digital Overload Exploration',
+    desc: 'Four-quadrant empathy map unpacking what users think, feel, say, and do when trapped between study/work reliance on devices and escalating digital exhaustion.',
+    patterns: 'Radial 4-step empathy ring, callout annotation lines, verbatim quote clustering',
+    tokens: 'Quadrant Blue (#3B82F6), Royal Indigo (#312E81), Vivid Violet (#9333EA)',
+    viewport: 'Figma USDR Research Frame (1920 × 1080 px)',
+    isDesktop: true
+  },
+  'hc-usdr-journey': {
+    project: 'healing',
+    src: 'hc_figma_06_journey_map.png',
+    badge: 'HEALING CIRCLE · FIGMA USDR · 06',
+    title: 'User Journey Map — Morning to Night',
+    desc: 'Day-in-the-life timeline tracking activities, internal thoughts, emotional shifts, and recurring pain points from focused morning classes to restless late-night scrolling.',
+    patterns: '4-column chronological matrix (Morning → Night), multi-row experience lanes',
+    tokens: 'Deep Plum Columns (#3B0764), Translucent Violet Borders, Time-of-Day Pills',
+    viewport: 'Figma USDR Research Frame (1920 × 1080 px)',
+    isDesktop: true
+  },
+  'hc-usdr-storyboard': {
+    project: 'healing',
+    src: 'hc_figma_07_storyboard.png',
+    badge: 'HEALING CIRCLE · FIGMA USDR · 07',
+    title: 'Scenario Storyboard — Screen Fatigue Cycle',
+    desc: 'Visual 4-panel storyboard illustrating how morning phone checks, daytime study notifications, and late-night "just 5 more minutes" loops compound burnout.',
+    patterns: '4-frame sequential comic panel layout, environmental context sketching',
+    tokens: 'High-Contrast Monochrome Panels, Soft Navy Canvas (#120E36)',
+    viewport: 'Figma USDR Research Frame (1920 × 1080 px)',
+    isDesktop: true
+  },
+  'hc-usdr-hmw': {
+    project: 'healing',
+    src: 'hc_figma_08_hmw.png',
+    badge: 'HEALING CIRCLE · FIGMA USDR · 08',
+    title: 'How Might We? — Design Exploration Prompts',
+    desc: 'Structured HMW opportunity statements framing gentle doomscrolling friction, mindful micro-breaks, automatic team offline boundaries, and visual sleep/focus impact summaries.',
+    patterns: 'Cursor-anchored callout pill, ruled opportunity statement ledger',
+    tokens: 'Deep Indigo Canvas (#120E36), Thin Luminous Hairline Frame, White Sans',
+    viewport: 'Figma USDR Research Frame (1920 × 1080 px)',
+    isDesktop: true
+  },
 
   // ===================== PAWBRIDGE (NEW LIVE PROTOTYPE SCREENS) =====================
   'pb-home': {
@@ -494,7 +582,22 @@ const projectGroups = {
     'gouni-10-predeparture',
     'gouni-11-community'
   ],
-  healing: ['hc-mobile', 'hc-dashboard', 'hc-rituals', 'hc-interviews', 'hc-concept', 'hc-flow'],
+  healing: [
+    'hc-mobile',
+    'hc-dashboard',
+    'hc-rituals',
+    'hc-interviews',
+    'hc-concept',
+    'hc-flow',
+    'hc-usdr-survey-usage',
+    'hc-usdr-survey-triggers',
+    'hc-usdr-interviews',
+    'hc-usdr-persona',
+    'hc-usdr-empathy',
+    'hc-usdr-journey',
+    'hc-usdr-storyboard',
+    'hc-usdr-hmw'
+  ],
   pawbridge: ['pb-home', 'pb-directory', 'pb-ngo-profile', 'pb-rescues', 'pb-get-involved', 'pb-donate']
 };
 
